@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "650dc4dc384dd06ad74ce44d6255b252eebc490d11ef8d95ca899e98296a67f2",
+  "bench": "orthologs",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T070905655843_orthologs_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.2-astra",
+    "prompt_sha256": "b8e78ca6668f761414f3beb0faf7ec79b36a211aaa417fb8dd301a957856ec88",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "CairnOrtho"
+}
